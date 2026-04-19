@@ -1,0 +1,7 @@
+telethon>=1.36.0
+opentele>=1.15.1
+pyrogram>=2.0.106
+tgcrypto>=1.2.5
+rich>=13.7.0
+python-socks[asyncio]>=2.4.4
+python-dotenv>=1.0.1
